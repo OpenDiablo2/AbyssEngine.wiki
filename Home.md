@@ -1,3 +1,3 @@
 Welcome to the AbyssEngine wiki!
 
-[Scripting Language](script)
+[Scripting Language](scripting-language)
